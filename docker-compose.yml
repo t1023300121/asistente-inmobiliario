@@ -1,0 +1,11 @@
+version: '3.8'
+
+services:
+  asistente_ia:
+    build: .
+    container_name: asistente_inmobiliario_api
+    ports:
+      - "8000:8000"
+    environment:
+      - GOOGLE_API_KEY=${GOOGLE_API_KEY}
+    restart: unless-stopped
